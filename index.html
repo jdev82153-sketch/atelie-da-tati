@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ateliê da Tati | Salão de Beleza em Jales</title>
+<meta name="description" content="Corte, escova, coloração, loiros e alongamento de cílios em Jales. Agende pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bronze:#A9714B;
+  --bronze-dark:#8A5834;
+  --verde:#1F3A2E;
+  --papel:#FAF7F2;
+  --madeira:#EFE8DD;
+  --tinta:#2B2420;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',system-ui,sans-serif;font-weight:300;color:var(--tinta);background:var(--papel);line-height:1.7;font-size:17px}
+h1,h2,h3{font-family:'Cinzel',Georgia,serif;font-weight:500;line-height:1.2;color:var(--verde)}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);margin-bottom:1.2rem;letter-spacing:.02em}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 1.4rem}
+section{padding:4.5rem 0}
+:focus-visible{outline:3px solid var(--bronze);outline-offset:3px}
+
+/* topo */
+header{position:sticky;top:0;z-index:10;background:rgba(250,247,242,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--madeira)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+header strong{font-family:'Cinzel',serif;font-weight:600;color:var(--bronze-dark);font-size:1.05rem;letter-spacing:.04em}
+nav{display:flex;gap:1.4rem;font-size:.95rem}
+nav a{text-decoration:none}
+nav a:hover{color:var(--bronze-dark)}
+@media(max-width:620px){nav a:not(.nav-cta){display:none}}
+.nav-cta{background:var(--verde);color:#fff;padding:.35rem 1rem;border-radius:99px}
+.nav-cta:hover{background:var(--bronze-dark)!important;color:#fff!important}
+
+/* hero */
+.hero{background:var(--madeira);padding:3rem 0 4rem;text-align:center}
+.hero img{width:min(560px,92%);height:auto;display:block;margin:0 auto 2rem;box-shadow:0 1px 0 var(--bronze)}
+.hero p{max-width:34rem;margin:0 auto 2rem;font-size:1.15rem}
+.btn{display:inline-block;background:var(--bronze);color:#fff;text-decoration:none;font-weight:500;padding:.9rem 2rem;border-radius:99px;transition:background .2s}
+.btn:hover{background:var(--bronze-dark)}
+.btn.escuro{background:var(--verde)}
+.btn.escuro:hover{background:#142a20}
+
+/* serviços */
+.servicos ul{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0 3rem}
+.servicos li{padding:1.1rem 0;border-bottom:1px solid var(--madeira)}
+.servicos h3{font-size:1.05rem;margin-bottom:.15rem}
+.servicos li p{font-size:.97rem}
+
+/* trabalhos */
+.trabalhos{background:var(--verde);color:#EFE8DD}
+.trabalhos h2{color:#fff}
+.fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.fotos img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block}
+.trabalhos .legenda{margin-top:1.4rem}
+.trabalhos a{color:#fff}
+
+/* sobre */
+.sobre .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:start}
+@media(max-width:760px){.sobre .wrap{grid-template-columns:1fr}}
+.nota{font-family:'Cinzel',serif;font-size:3rem;color:var(--bronze);line-height:1}
+.nota small{display:block;font-family:'Jost',sans-serif;font-size:1rem;color:var(--tinta);margin-top:.4rem}
+
+/* contato */
+.contato{background:var(--madeira)}
+.contato .wrap{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+@media(max-width:760px){.contato .wrap{grid-template-columns:1fr}}
+dl{display:grid;grid-template-columns:auto 1fr;gap:.6rem 1.2rem}
+dt{font-weight:500;color:var(--verde)}
+dd a{text-decoration-color:var(--bronze)}
+.acoes{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.8rem}
+
+footer{text-align:center;padding:1.6rem 1rem;font-size:.9rem;background:var(--verde);color:#EFE8DD}
+
+.zap{position:fixed;right:1rem;bottom:1rem;z-index:20;background:#25883F;color:#fff;text-decoration:none;font-weight:500;padding:.8rem 1.3rem;border-radius:99px;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.zap:hover{background:#1c6f32}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <strong>Ateliê da Tati</strong>
+    <nav>
+      <a href="#servicos">Serviços</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#contato">Contato</a>
+      <a class="nav-cta" href="https://wa.me/5517997817459?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20no%20Ateli%C3%AA%20da%20Tati">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <img src="logo.jpeg" alt="Logo do Ateliê da Tati">
+    <p>Cabelo feito com atenção ao detalhe, no seu ritmo e do jeito que você pediu. Atendimento com hora marcada em Jales.</p>
+    <a class="btn" href="https://wa.me/5517997817459?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20no%20Ateli%C3%AA%20da%20Tati">Agendar pelo WhatsApp</a>
+  </div>
+</div>
+
+<section class="servicos" id="servicos">
+  <div class="wrap">
+    <h2>Serviços</h2>
+    <ul>
+      <li><h3>Corte</h3><p>Sob medida para o seu rosto e a sua rotina.</p></li>
+      <li><h3>Escova</h3><p>Brilho e alinhamento para o dia a dia ou para eventos.</p></li>
+      <li><h3>Coloração</h3><p>Tons de vermelho, castanho e cobre com acabamento brilhante.</p></li>
+      <li><h3>Loiros e mechas</h3><p>Do platinado ao dourado, com cuidado para manter o fio saudável.</p></li>
+      <li><h3>Alongamento de cílios</h3><p>Com a Naiara, no próprio ateliê.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="trabalhos" id="trabalhos">
+  <div class="wrap">
+    <h2>Trabalhos</h2>
+    <div class="fotos">
+      <img src="trabalho-1.jpeg" alt="Cabelo liso com coloração vermelho acobreado" loading="lazy">
+      <img src="trabalho-2.jpeg" alt="Cabelo loiro platinado com corte em camadas" loading="lazy">
+    </div>
+    <p class="legenda">Veja mais no Instagram <a href="https://www.instagram.com/atelliedatati/" target="_blank" rel="noopener">@atelliedatati</a>.</p>
+  </div>
+</section>
+
+<section class="sobre" id="sobre">
+  <div class="wrap">
+    <div>
+      <h2>Um ateliê, não uma fila</h2>
+      <p>No Ateliê da Tati, cada atendimento começa ouvindo o que você quer. A Tati explica o que vai fazer, usa bons produtos e respeita a sua opinião do começo ao fim.</p>
+    </div>
+    <div>
+      <p class="nota">5,0<small>nota no Google, com 58 avaliações de clientes</small></p>
+      <p style="margin-top:1rem">Muitas clientes voltam há anos e indicam para amigas.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="wrap">
+    <div>
+      <h2>Venha nos visitar</h2>
+      <dl>
+        <dt>Endereço</dt>
+        <dd>R. Maestro Erlon Chaves, 418<br>Jardim Aclimação, Jales - SP</dd>
+        <dt>Horário</dt>
+        <dd>Terça a sábado, 7h às 18h<br>Fechado domingo e segunda</dd>
+        <dt>WhatsApp</dt>
+        <dd><a href="https://wa.me/5517997817459">(17) 99781-7459</a></dd>
+        <dt>Instagram</dt>
+        <dd><a href="https://www.instagram.com/atelliedatati/" target="_blank" rel="noopener">@atelliedatati</a></dd>
+      </dl>
+      <div class="acoes">
+        <a class="btn" href="https://wa.me/5517997817459?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20no%20Ateli%C3%AA%20da%20Tati">Agendar horário</a>
+        <a class="btn escuro" href="https://www.google.com/maps/search/?api=1&query=Ateli%C3%AA%20da%20Tati%20Sal%C3%A3o%20de%20Beleza%20Jales" target="_blank" rel="noopener">Ver no mapa</a>
+      </div>
+    </div>
+    <div>
+      <h2>Como agendar</h2>
+      <p>Chame no WhatsApp, diga o serviço que você quer e escolha o melhor dia. A Tati confirma o horário com você.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>© 2026 Ateliê da Tati • Jales, SP</footer>
+
+<a class="zap" href="https://wa.me/5517997817459?text=Ol%C3%A1%2C%20quero%20agendar%20um%20hor%C3%A1rio%20no%20Ateli%C3%AA%20da%20Tati" aria-label="Falar no WhatsApp">WhatsApp</a>
+
+</body>
+</html>
